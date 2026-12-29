@@ -6,6 +6,7 @@
 
   // opening: one phone, three apps
   const hero = $('.hero'), nav = $('#nav'), pick = $('.pick'), order = ['ws', 'mz', 'paci'];
+  const skies = { ws: ['day', '#8aa5eb'], mz: ['dusk', '#dd98b3'], paci: ['night-sky', '#080f34'] };
   const place = () => {
     const b = $('[aria-pressed="true"]', pick);
     pick.style.setProperty('--px', b.offsetLeft + 'px');
@@ -15,6 +16,8 @@
     hero.dataset.app = app;
     $$('[data-go]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.go === app));
     nav.classList.toggle('dark', app === 'paci');
+    document.body.className = skies[app][0]; // also colours the strip above the page on iPhones
+    $('meta[name="theme-color"]').content = skies[app][1];
     place();
   };
   place();

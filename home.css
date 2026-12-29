@@ -1,5 +1,7 @@
 /* The home page. Loaded after site.css. */
 
+body{transition:background-color 1.2s}
+
 /* opening: one phone, three apps, and the sky changes with them */
 .hero{transition:color .8s}
 .hero[data-app="paci"]{color:#fff}
@@ -56,7 +58,7 @@ h1 .swap{color:rgba(19,21,43,.64);transition:color .8s}
 .tile[data-step="0"] .l0,.tile[data-step="1"] .l1,.tile[data-step="2"] .l2{opacity:1;transform:none;transition-delay:.12s}
 
 /* Mindzy */
-.mz{padding:clamp(80px,8vw,110px) 0 0}
+.mz{padding:clamp(80px,8vw,110px) 0 0;scroll-margin-top:-10px}
 .head{text-align:center;max-width:46rem;margin:0 auto clamp(36px,5vw,64px)}
 .head .get{justify-content:center;margin-top:26px}
 .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
@@ -95,6 +97,7 @@ h1 .swap{color:rgba(19,21,43,.64);transition:color .8s}
 .pair dt{font:500 1.18rem/1.4 var(--display);letter-spacing:-.015em}
 .pair dd{color:var(--soft)}
 
+@media (max-width:960px),(max-height:680px){.ws{scroll-margin-top:108px} .mz{scroll-margin-top:28px}}
 @media (min-width:961px) and (min-height:681px){
   .js .ws{height:310vh}
   .js .ws .stick{position:sticky;top:0;height:100vh}
