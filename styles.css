@@ -312,6 +312,28 @@ section {
     opacity: 1;
 }
 
+/* An app with a picture of itself, across both columns */
+.app-card-wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 48px;
+    padding-bottom: 0;
+}
+
+.app-card-wide > div {
+    padding-bottom: 32px;
+}
+
+.app-card-wide > img {
+    align-self: end;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 28px 28px 0 0;
+}
+
 .app-card-header {
     margin-bottom: 1rem;
 }
@@ -685,6 +707,16 @@ footer {
 
     .apps-grid {
         grid-template-columns: 1fr;
+    }
+
+    .app-card-wide {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .app-card-wide > img {
+        justify-self: center;
+        max-width: 260px;
     }
 
     .principles-grid {
