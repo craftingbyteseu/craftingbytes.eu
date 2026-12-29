@@ -1,0 +1,315 @@
+/* Paci's own pages, in the colours of the app. They sit on top of styles.css. */
+
+.paci {
+    --coral: #ee9078;
+    --coral-deep: #e07a60;
+    --cream: #fff7f1;
+    --cocoa: #38241f;
+    --rounded: ui-rounded, "SF Pro Rounded", 'Inter', -apple-system, sans-serif;
+}
+
+.paci h1,
+.paci h2,
+.paci h3,
+.paci summary,
+.paci-brand {
+    font-family: var(--rounded);
+}
+
+.paci main a,
+.paci .privacy-section a {
+    color: #f6ab97;
+}
+
+.paci-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.paci-brand img {
+    border-radius: 23%;
+}
+
+/* The top: the app's coral, with its Today page */
+.paci-hero {
+    background: linear-gradient(170deg, var(--coral), var(--coral-deep));
+    color: var(--cocoa);
+    padding-top: 64px;
+    overflow: hidden;
+}
+
+.paci-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: clamp(24px, 5vw, 72px);
+    align-items: center;
+    max-width: 1080px;
+}
+
+.paci-hero-text {
+    padding: 56px 0;
+}
+
+.paci-hero h1 {
+    font-size: clamp(2.4rem, 5.6vw, 4rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 28px 0 20px;
+    text-wrap: balance;
+}
+
+.paci-lead {
+    font-size: 1.2rem;
+    line-height: 1.55;
+    max-width: 30em;
+    font-weight: 500;
+}
+
+.paci-soon {
+    display: inline-block;
+    margin: 28px 0 16px;
+    padding: 13px 22px;
+    border-radius: 100px;
+    background: var(--cocoa);
+    color: var(--cream);
+    font-weight: 600;
+}
+
+.paci-small {
+    font-size: 0.9rem;
+    font-weight: 500;
+    max-width: 34em;
+}
+
+.paci-phone {
+    align-self: end;
+    justify-self: center;
+    width: min(100%, 340px);
+    height: 600px;
+    margin-top: 48px;
+    border: 10px solid #17100e;
+    border-bottom: 0;
+    border-radius: 54px 54px 0 0;
+    overflow: hidden;
+    background: var(--cream);
+    box-shadow: 0 30px 60px rgba(84, 32, 18, 0.35);
+}
+
+.paci-phone img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* The pictures from the App Store, in a row that scrolls sideways */
+.paci-gallery {
+    padding: 56px 0 24px;
+}
+
+.paci-gallery ul {
+    display: flex;
+    gap: 18px;
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding: 0 max(24px, calc((100vw - 1080px) / 2 + 24px)) 20px;
+    scroll-padding-left: max(24px, calc((100vw - 1080px) / 2 + 24px));
+}
+
+.paci-gallery li {
+    flex: none;
+    scroll-snap-align: start;
+}
+
+.paci-gallery img {
+    display: block;
+    width: clamp(200px, 24vw, 248px);
+    height: auto;
+    border-radius: 26px;
+}
+
+/* Words */
+.paci main .container {
+    max-width: 1080px;
+}
+
+.paci main section h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.paci-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px clamp(24px, 6vw, 80px);
+}
+
+.paci-what,
+.paci-help {
+    padding: 56px 0;
+}
+
+.paci-cols p,
+.paci-cols li,
+.paci-help p {
+    color: rgba(241, 240, 255, 0.78);
+    line-height: 1.65;
+}
+
+.paci-cols ul {
+    margin-left: 1.15rem;
+}
+
+.paci-cols li {
+    margin-bottom: 6px;
+}
+
+.paci-cols li::marker {
+    color: var(--coral);
+}
+
+.paci-pro {
+    background: var(--cream);
+    color: var(--cocoa);
+    padding: 60px 0;
+}
+
+.paci .paci-pro p,
+.paci .paci-pro li {
+    color: var(--cocoa);
+}
+
+.paci-pro p {
+    margin-top: 14px;
+}
+
+.paci .paci-help h2 {
+    font-size: 2rem;
+}
+
+.paci-help details {
+    border-bottom: 1px solid var(--border);
+    max-width: 780px;
+}
+
+.paci-help summary {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    font-size: 1.08rem;
+    font-weight: 600;
+    list-style: none;
+}
+
+.paci-help summary::-webkit-details-marker {
+    display: none;
+}
+
+.paci-help summary::after {
+    content: "+";
+    color: var(--coral);
+    font-size: 1.5rem;
+    line-height: 1.1;
+}
+
+.paci-help details[open] summary::after {
+    content: "–";
+}
+
+.paci-help summary:focus-visible,
+.paci-gallery ul:focus-visible,
+.paci a:focus-visible {
+    outline: 2px solid var(--coral);
+    outline-offset: 3px;
+}
+
+.paci-help details p {
+    margin-bottom: 12px;
+}
+
+.paci-help details p:last-child {
+    margin-bottom: 20px;
+}
+
+.paci-help strong,
+.paci-write strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.paci-write {
+    margin-top: 40px;
+    max-width: 780px;
+}
+
+.paci-write h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+.paci-write p {
+    margin-bottom: 12px;
+}
+
+/* The privacy policy */
+.paci .privacy-hero .paci-brand {
+    color: var(--coral);
+    font-size: 1.25rem;
+    margin-bottom: 14px;
+}
+
+.paci-short {
+    background: var(--cream);
+    color: var(--cocoa);
+    border-radius: 20px;
+    padding: 24px 28px;
+    margin-bottom: 2.75rem;
+}
+
+.paci-short h2 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.paci-short ul {
+    margin-left: 1.15rem;
+}
+
+.paci-short li {
+    margin-bottom: 6px;
+}
+
+.paci .privacy-section {
+    scroll-margin-top: 84px;
+}
+
+.paci .privacy-section p,
+.paci .privacy-section li {
+    color: rgba(241, 240, 255, 0.76);
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .paci-hero-grid,
+    .paci-cols {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .paci-hero-text {
+        padding: 40px 0 0;
+    }
+
+    .paci-phone {
+        width: min(82%, 320px);
+        height: 460px;
+        margin-top: 32px;
+    }
+}
