@@ -1,315 +1,69 @@
-/* Paci's own pages, in the colours of the app. They sit on top of styles.css. */
+/* Paci's own page. Loaded after site.css. */
 
-.paci {
-    --coral: #ee9078;
-    --coral-deep: #e07a60;
-    --cream: #fff7f1;
-    --cocoa: #38241f;
-    --rounded: ui-rounded, "SF Pro Rounded", 'Inter', -apple-system, sans-serif;
-}
+.hero .paci-name{font:600 1.5rem/1 var(--display);letter-spacing:-.02em;gap:12px;margin-bottom:22px}
+.hero .paci-name img{width:52px;height:52px;border-radius:12px}
+.hero .lead{margin:20px auto 26px;max-width:32em;font-size:18.5px;color:#dfe2f8;text-wrap:balance}
+.hero .fine{margin:16px auto 0;max-width:46em;font-size:15px;color:#d3d8f5;text-wrap:balance}
 
-.paci h1,
-.paci h2,
-.paci h3,
-.paci summary,
-.paci-brand {
-    font-family: var(--rounded);
-}
+/* screens, in a row that scrolls sideways */
+.shots{padding:clamp(70px,9vw,120px) 0 0}
+.shots-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:clamp(30px,4vw,48px)}
+.turn{display:flex;gap:8px;flex:none}
+html:not(.js) .turn{display:none}
+.turn button{display:grid;place-items:center;width:48px;height:48px;border-radius:99px;background:var(--mist);transition:background .25s,opacity .25s}
+.turn button:hover{background:#e6e8f6}
+.turn button[aria-disabled="true"]{opacity:.4;cursor:default}
+.turn button::before{content:"";width:10px;height:10px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateX(-2px) rotate(45deg)}
+.turn .prev::before{transform:translateX(2px) rotate(-135deg)}
+.row{--gut:max(var(--pad),(100vw - var(--wrap))/2);display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gut) 24px;scroll-padding-left:var(--gut);scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.shot{flex:none;width:min(348px,80vw);height:590px;padding:30px 28px 0;scroll-snap-align:start;color:#4b4552}
+.shot h3{color:var(--ink);font-size:1.45rem}
+.shot p{margin-top:8px;font-size:16px;min-height:3.2em}
+.shot .phone{--w:min(272px,64vw);margin:24px auto 0}
+.shot .pro{display:inline-block;margin-left:4px;padding:1px 10px;border-radius:99px;background:var(--ink);color:#fff;font-size:13.5px;font-weight:600;white-space:nowrap}
+.shot.dusk .phone{--w:200px;box-shadow:inset 0 0 0 1.2px #6d707c,inset 0 0 0 2.4px #1c1d24,0 30px 60px -20px rgba(0,0,0,.7)} /* whole, since the timer is at the bottom of the screen */
+.peach{background:#fdeee7} .mint{background:#e6f4ee} .lilac{background:#eceafb} .honey{background:#fdf3dc} .sky{background:#e5f0fa} .dusk{background:#15193f;color:#c3c8ec} .dusk h3{color:#fff} .rose{background:#fbeaec} .stone{background:#f0eeec}
+.shot.dusk .pro{background:#fff;color:var(--ink)}
 
-.paci main a,
-.paci .privacy-section a {
-    color: #f6ab97;
-}
+/* what it does */
+.does{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,64px) clamp(30px,7vw,110px);padding-top:clamp(80px,10vw,140px)}
+.does>div{border-top:1px solid var(--line);padding-top:26px}
+.does h2,.plan h2{font-size:clamp(1.5rem,1.25rem + .9vw,2rem);letter-spacing:-.026em;line-height:1.15;margin-bottom:14px}
+.does p,.does li{color:var(--soft)}
+.ticks li{position:relative;padding-left:30px}
+.ticks li+li{margin-top:9px}
+.ticks li::before{content:"";position:absolute;left:4px;top:.42em;width:12px;height:6.5px;border:solid var(--accent);border-width:0 0 2px 2px;transform:rotate(-45deg)}
 
-.paci-brand {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    font-size: 1.5rem;
-    font-weight: 800;
-}
+/* free, and Pro */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-top:clamp(80px,10vw,140px)}
+.plan{padding:clamp(30px,4vw,52px)}
+.plan.free{background:var(--mist)} .plan.free li{color:#3f4462}
+.plan.pro-plan{color:#fff;background:#0d1440}
+.pro-plan>.bg{opacity:.55;object-position:50% 0} .plan.pro-plan li,.plan.pro-plan p{color:#e2e5fb}
+.pro-plan .ticks li::before{border-color:#b7bdff}
+.plan p{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2)}
 
-.paci-brand img {
-    border-radius: 23%;
-}
+/* help */
+.help{scroll-margin-top:0;padding-bottom:0}
+.help>div:first-child p{margin-top:18px;color:var(--soft);max-width:24em}
+.help details{border-bottom:1px solid var(--line)}
+.help details:first-child{border-top:1px solid var(--line)}
+.help summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;cursor:pointer;list-style:none;font:500 1.18rem/1.3 var(--display);letter-spacing:-.015em}
+.help summary::-webkit-details-marker{display:none}
+.help summary::after{content:"";flex:none;width:9px;height:9px;margin:-5px 5px 0 0;border:solid #7b80a0;border-width:0 1.75px 1.75px 0;transform:rotate(45deg);transition:transform .4s var(--ease)}
+.help details[open] summary::after{transform:translateY(4px) rotate(225deg)}
+.help details p{color:var(--soft);margin-bottom:12px;max-width:36em}
+.help details p:last-child{margin-bottom:26px}
+.help strong,.end strong{font-weight:600;color:var(--ink)}
+.help details a{color:#4a43d6}
+.end .also{margin-top:22px;font-size:15.5px;color:#3d4266;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}
 
-/* The top: the app's coral, with its Today page */
-.paci-hero {
-    background: linear-gradient(170deg, var(--coral), var(--coral-deep));
-    color: var(--cocoa);
-    padding-top: 64px;
-    overflow: hidden;
-}
-
-.paci-hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-    gap: clamp(24px, 5vw, 72px);
-    align-items: center;
-    max-width: 1080px;
-}
-
-.paci-hero-text {
-    padding: 56px 0;
-}
-
-.paci-hero h1 {
-    font-size: clamp(2.4rem, 5.6vw, 4rem);
-    font-weight: 800;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    margin: 28px 0 20px;
-    text-wrap: balance;
-}
-
-.paci-lead {
-    font-size: 1.2rem;
-    line-height: 1.55;
-    max-width: 30em;
-    font-weight: 500;
-}
-
-.paci-soon {
-    display: inline-block;
-    margin: 28px 0 16px;
-    padding: 13px 22px;
-    border-radius: 100px;
-    background: var(--cocoa);
-    color: var(--cream);
-    font-weight: 600;
-}
-
-.paci-small {
-    font-size: 0.9rem;
-    font-weight: 500;
-    max-width: 34em;
-}
-
-.paci-phone {
-    align-self: end;
-    justify-self: center;
-    width: min(100%, 340px);
-    height: 600px;
-    margin-top: 48px;
-    border: 10px solid #17100e;
-    border-bottom: 0;
-    border-radius: 54px 54px 0 0;
-    overflow: hidden;
-    background: var(--cream);
-    box-shadow: 0 30px 60px rgba(84, 32, 18, 0.35);
-}
-
-.paci-phone img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-/* The pictures from the App Store, in a row that scrolls sideways */
-.paci-gallery {
-    padding: 56px 0 24px;
-}
-
-.paci-gallery ul {
-    display: flex;
-    gap: 18px;
-    list-style: none;
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
-    padding: 0 max(24px, calc((100vw - 1080px) / 2 + 24px)) 20px;
-    scroll-padding-left: max(24px, calc((100vw - 1080px) / 2 + 24px));
-}
-
-.paci-gallery li {
-    flex: none;
-    scroll-snap-align: start;
-}
-
-.paci-gallery img {
-    display: block;
-    width: clamp(200px, 24vw, 248px);
-    height: auto;
-    border-radius: 26px;
-}
-
-/* Words */
-.paci main .container {
-    max-width: 1080px;
-}
-
-.paci main section h2 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    line-height: 1.2;
-    margin-bottom: 14px;
-}
-
-.paci-cols {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 44px clamp(24px, 6vw, 80px);
-}
-
-.paci-what,
-.paci-help {
-    padding: 56px 0;
-}
-
-.paci-cols p,
-.paci-cols li,
-.paci-help p {
-    color: rgba(241, 240, 255, 0.78);
-    line-height: 1.65;
-}
-
-.paci-cols ul {
-    margin-left: 1.15rem;
-}
-
-.paci-cols li {
-    margin-bottom: 6px;
-}
-
-.paci-cols li::marker {
-    color: var(--coral);
-}
-
-.paci-pro {
-    background: var(--cream);
-    color: var(--cocoa);
-    padding: 60px 0;
-}
-
-.paci .paci-pro p,
-.paci .paci-pro li {
-    color: var(--cocoa);
-}
-
-.paci-pro p {
-    margin-top: 14px;
-}
-
-.paci .paci-help h2 {
-    font-size: 2rem;
-}
-
-.paci-help details {
-    border-bottom: 1px solid var(--border);
-    max-width: 780px;
-}
-
-.paci-help summary {
-    cursor: pointer;
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 16px 0;
-    font-size: 1.08rem;
-    font-weight: 600;
-    list-style: none;
-}
-
-.paci-help summary::-webkit-details-marker {
-    display: none;
-}
-
-.paci-help summary::after {
-    content: "+";
-    color: var(--coral);
-    font-size: 1.5rem;
-    line-height: 1.1;
-}
-
-.paci-help details[open] summary::after {
-    content: "–";
-}
-
-.paci-help summary:focus-visible,
-.paci-gallery ul:focus-visible,
-.paci a:focus-visible {
-    outline: 2px solid var(--coral);
-    outline-offset: 3px;
-}
-
-.paci-help details p {
-    margin-bottom: 12px;
-}
-
-.paci-help details p:last-child {
-    margin-bottom: 20px;
-}
-
-.paci-help strong,
-.paci-write strong {
-    color: var(--text-primary);
-    font-weight: 600;
-}
-
-.paci-write {
-    margin-top: 40px;
-    max-width: 780px;
-}
-
-.paci-write h3 {
-    font-size: 1.25rem;
-    margin-bottom: 8px;
-}
-
-.paci-write p {
-    margin-bottom: 12px;
-}
-
-/* The privacy policy */
-.paci .privacy-hero .paci-brand {
-    color: var(--coral);
-    font-size: 1.25rem;
-    margin-bottom: 14px;
-}
-
-.paci-short {
-    background: var(--cream);
-    color: var(--cocoa);
-    border-radius: 20px;
-    padding: 24px 28px;
-    margin-bottom: 2.75rem;
-}
-
-.paci-short h2 {
-    font-size: 1.25rem;
-    margin-bottom: 10px;
-}
-
-.paci-short ul {
-    margin-left: 1.15rem;
-}
-
-.paci-short li {
-    margin-bottom: 6px;
-}
-
-.paci .privacy-section {
-    scroll-margin-top: 84px;
-}
-
-.paci .privacy-section p,
-.paci .privacy-section li {
-    color: rgba(241, 240, 255, 0.76);
-    font-size: 1rem;
-}
-
-@media (max-width: 768px) {
-    .paci-hero-grid,
-    .paci-cols {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .paci-hero-text {
-        padding: 40px 0 0;
-    }
-
-    .paci-phone {
-        width: min(82%, 320px);
-        height: 460px;
-        margin-top: 32px;
-    }
+@media (min-width:961px){.help>div:first-child{position:sticky;top:120px;align-self:start}}
+@media (max-width:700px){
+  .does,.plans{grid-template-columns:minmax(0,1fr)}
+  .plans{gap:14px}
+  .shots-head .turn{display:none}
+  .shot{height:550px;padding:26px 24px 0} .shot.dusk .phone{--w:188px}
+  .row{gap:12px}
 }

@@ -1,206 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crafting Bytes — Apps built with craft.</title>
-    <meta name="description" content="Crafting Bytes designs and builds mobile experiences people love. Privacy-first, security-focused, independently made.">
-    <meta name="keywords" content="mobile apps, iOS, app development, secure apps, indie developer, net worth tracker, quiz app, baby tracker">
-    <meta name="author" content="Crafting Bytes">
-    <link rel="canonical" href="https://craftingbytes.eu/">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <meta name="theme-color" content="#0a0a0f">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Crafting Bytes">
-    <meta property="og:url" content="https://craftingbytes.eu/">
-    <meta property="og:title" content="Crafting Bytes — Apps built with craft.">
-    <meta property="og:description" content="We design and build mobile experiences people love. Privacy-first, security-focused, independently made.">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Crafting Bytes — Apps built with craft.">
-    <meta name="twitter:description" content="We design and build mobile experiences people love. Privacy-first, security-focused, independently made.">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crafting Bytes — Apps built with craft.</title>
+<meta name="description" content="Crafting Bytes is a small independent studio that makes iPhone and iPad apps: WealthSnap, Mindzy and, soon, Paci.">
+<link rel="canonical" href="https://craftingbytes.eu/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#93aef0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crafting Bytes">
+<meta property="og:url" content="https://craftingbytes.eu/">
+<meta property="og:title" content="Crafting Bytes — Apps built with craft.">
+<meta property="og:description" content="A small independent studio that makes WealthSnap, Mindzy and, soon, Paci.">
+<meta property="og:image" content="https://craftingbytes.eu/images/site/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A hand holding a phone with WealthSnap, against a blue sky">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/wix-madefor-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/wix-madefor-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="bar">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="" width="28" height="28">Crafting Bytes</a>
+    <nav class="links" aria-label="Apps"><a href="#wealthsnap">WealthSnap</a><a href="#mindzy">Mindzy</a><a href="#paci">Paci</a></nav>
+    <a class="pill" href="#contact">Contact</a>
+    <details class="menu">
+      <summary aria-label="Menu"><i></i></summary>
+      <nav aria-label="Menu">
+        <a href="#wealthsnap"><img src="images/wealthsnap/icon.webp" alt="" width="34" height="34">WealthSnap</a>
+        <a href="#mindzy"><img src="images/mindzy/icon.webp" alt="" width="34" height="34">Mindzy</a>
+        <a href="#paci"><img src="images/paci/icon.webp" alt="" width="34" height="34">Paci</a>
+        <a class="pill" href="#contact">Contact</a>
+      </nav>
+    </details>
+  </div>
+</header>
 
-    <!-- Navigation -->
-    <nav class="nav">
-        <a href="#" class="nav-logo">Crafting Bytes</a>
-        <ul class="nav-links">
-            <li><a href="#apps">Apps</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<main id="main">
+<section class="hero" id="top" data-app="ws">
+  <div class="art" aria-hidden="true"><img class="s-ws" src="images/site/sky-day.webp" alt="" fetchpriority="high"><img class="s-mz" src="images/site/sky-dusk.webp" alt="" fetchpriority="low"><img class="s-paci" src="images/site/sky-night.webp" alt="" fetchpriority="low"></div>
+  <div class="wrap">
+    <h1>Apps built with craft.
+      <span class="sr">For your money, your friends and your family.</span>
+      <span class="swap" aria-hidden="true"><span class="v-ws">For your money.</span><span class="v-mz">For your friends.</span><span class="v-paci">For your family.</span></span>
+    </h1>
+    <div class="pick" role="group" aria-label="Show an app">
+      <button type="button" data-go="ws" aria-pressed="true"><img src="images/wealthsnap/icon.webp" alt="" width="28" height="28">WealthSnap</button>
+      <button type="button" data-go="mz" aria-pressed="false"><img src="images/mindzy/icon.webp" alt="" width="28" height="28">Mindzy</button>
+      <button type="button" data-go="paci" aria-pressed="false"><img src="images/paci/icon.webp" alt="" width="28" height="28">Paci</button>
+    </div>
+    <div class="swap cta">
+      <a class="badge v-ws" href="https://apps.apple.com/app/id6770276541"><img src="images/site/appstore.svg" alt="Download WealthSnap on the App Store" width="150" height="50"></a>
+      <a class="badge v-mz" href="https://apps.apple.com/app/id6759401430"><img src="images/site/appstore.svg" alt="Download Mindzy on the App Store" width="150" height="50"></a>
+      <a class="soon v-paci" href="#paci">Coming soon to iPhone</a>
+    </div>
+  </div>
+  <div class="hold">
+    <div class="glass"><div class="strip">
+      <img src="images/wealthsnap/overview.webp" alt="WealthSnap showing a net worth chart and what changed this month" width="900" height="1955">
+      <img src="images/mindzy/room.webp" alt="A live Mindzy room where five players answer a question about moons" width="900" height="1955">
+      <img src="images/paci/sleep.webp" alt="Paci showing a baby's sleep over the last seven days" width="900" height="1955">
+    </div><i class="isle"></i></div>
+    <img src="images/site/hand.webp" alt="" width="960" height="1429" fetchpriority="high">
+  </div>
+</section>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="hero-content">
-            <div class="hero-badge">Mobile App Studio</div>
-            <h1>Apps built with craft.</h1>
-            <p class="hero-sub">We design and build mobile experiences people love.</p>
-            <a href="#apps" class="btn btn-primary">See Our Apps</a>
-        </div>
-    </section>
+<section class="say wrap" id="apps">
+  <p id="say">Crafting Bytes is a small independent studio. We make <span class="ic"><img src="images/wealthsnap/icon.webp" alt=""> WealthSnap</span> to track what you own, <span class="ic"><img src="images/mindzy/icon.webp" alt=""> Mindzy</span> to play quizzes with friends and, soon, <span class="ic"><img src="images/paci/icon.webp" alt=""> Paci</span> to look after a baby’s day.</p>
+</section>
 
-    <!-- Apps -->
-    <section id="apps">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-label">Our Work</div>
-                <h2 class="section-title">Our Apps</h2>
-            </div>
-            <div class="apps-grid">
+<section class="ws" id="wealthsnap">
+  <div class="stick wrap">
+    <div class="txt">
+      <h2><span class="name"><img src="images/wealthsnap/icon.webp" alt="">WealthSnap</span> <span class="q">Your whole net worth, at a glance.</span></h2>
+      <ol class="steps">
+        <li class="on"><button type="button" aria-expanded="true">Everything in one number</button><div class="more"><p>Cash, investments, property, crypto and collectibles, in every currency you hold, converted at live exchange rates.</p></div></li>
+        <li><button type="button" aria-expanded="false">See what changed</button><div class="more"><p>Each snapshot is dated, so your check-ins build a history. Follow your budget and savings rate alongside it.</p></div></li>
+        <li><button type="button" aria-expanded="false">No bank logins</button><div class="more"><p>You enter your own numbers and they stay on your device. There are no accounts to link.</p></div></li>
+      </ol>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6770276541"><img src="images/site/appstore.svg" alt="Download WealthSnap on the App Store" width="150" height="50"></a>
+        <a href="wealthsnap-privacy.html">Privacy policy</a><a href="wealthsnap-data-sources.html">Data sources</a>
+      </div>
+    </div>
+    <div class="tile" id="wstile" data-step="0">
+      <img class="bg" src="images/site/sky-day.webp" alt="" loading="lazy">
+      <div class="phone"><div><img src="images/wealthsnap/overview.webp" alt="WealthSnap overview screen" loading="lazy"><img class="b" src="images/wealthsnap/accounts.webp" alt="" loading="lazy"><i class="isle"></i></div></div>
+      <img class="lift l0" src="images/wealthsnap/part-net-worth.webp" alt="Net worth of €310,281.46 with a chart going up since July 2024" width="1264" height="1090" loading="lazy">
+      <img class="lift l1" src="images/wealthsnap/part-changed.webp" alt="What changed since September 9: stocks, crypto, metals and money flows" width="1264" height="842" loading="lazy">
+      <img class="lift l2" src="images/wealthsnap/part-cash.webp" alt="Cash and banking accounts typed in by hand" width="1268" height="946" loading="lazy">
+    </div>
+  </div>
+</section>
 
-                <!-- WealthSnap -->
-                <div class="app-card">
-                    <div class="app-card-header">
-                        <div class="app-name">WealthSnap</div>
-                        <div class="app-tagline">Your whole net worth, at a glance.</div>
-                    </div>
-                    <p class="app-description">Track everything you own and owe — cash, investments, property, crypto and collectibles — across every currency you hold. No bank logins and no account linking: you enter your own numbers and they stay on your device. Dated snapshots turn each check-in into a history you can watch grow.</p>
-                    <div class="app-pills">
-                        <span class="pill">💰 Every Asset Class</span>
-                        <span class="pill">🌍 Multi-Currency</span>
-                        <span class="pill">📈 Snapshot History</span>
-                        <span class="pill">🔒 No Bank Linking</span>
-                    </div>
-                    <div class="app-actions">
-                        <a href="https://apps.apple.com/ro/app/wealthsnap-net-worth-tracker/id6770276541" class="btn btn-ghost" target="_blank" rel="noopener">App Store</a>
-                        <a href="wealthsnap-privacy.html" class="btn btn-link">Privacy Policy</a>
-                        <a href="wealthsnap-data-sources.html" class="btn btn-link">Data Sources</a>
-                    </div>
-                </div>
+<section class="mz" id="mindzy">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="name"><img src="images/mindzy/icon.webp" alt="">Mindzy</span> <span class="q">Play live quizzes with your friends.</span></h2>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6759401430"><img src="images/site/appstore.svg" alt="Download Mindzy on the App Store" width="150" height="50"></a>
+        <a href="mindzy-privacy.html">Privacy policy</a>
+      </div>
+    </div>
+    <div class="bento">
+      <div class="tile big t-live"><img class="bg" src="images/site/sky-dusk.webp" alt="" loading="lazy">
+        <div class="txt"><h3>Everyone answers at once</h3><p>Open a room for up to 8 people. You all get the same questions at the same time, and you can react as you play.</p></div>
+        <div class="phone"><div><img src="images/mindzy/room.webp" alt="A Mindzy room after a question, with each player's answer and score" loading="lazy"></div></div>
+      </div>
+      <div class="tile small t-day"><h3>A new quiz every day</h3><p>One daily quiz and one leaderboard to climb.</p>
+        <div class="rows"><img src="images/mindzy/part-leaderboard.webp" alt="Daily quiz leaderboard among friends" width="1224" height="948" loading="lazy"></div>
+      </div>
+      <div class="tile small t-any"><h3>Quizzes about anything</h3><p>Type a topic and AI writes the questions.</p>
+        <img class="c1" src="images/mindzy/part-topic.webp" alt="Quiz title field with Movies of the 90s typed in" width="1224" height="502" loading="lazy">
+        <img class="c2" src="images/mindzy/part-length.webp" alt="Slider set to 50 questions" width="1224" height="486" loading="lazy">
+      </div>
+      <div class="tile big t-time">
+        <div class="txt"><h3>Play against the clock</h3><p>Pick a timed round, or go for Rush when you want it faster.</p></div>
+        <div class="phone"><div><img src="images/mindzy/question.webp" alt="A timed question: which animal has three hearts?" loading="lazy"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <!-- Mindzy -->
-                <div class="app-card">
-                    <div class="app-card-header">
-                        <div class="app-name">Mindzy</div>
-                        <div class="app-tagline">Play live quizzes with your friends.</div>
-                    </div>
-                    <p class="app-description">Open a room for up to 8 people and play the same questions live, take on the quiz of the day, or type any topic and let AI write a quiz for you. Add friends, compare your streaks and wins, and climb the daily leaderboard.</p>
-                    <div class="app-pills">
-                        <span class="pill">🎮 Live Rooms</span>
-                        <span class="pill">🧠 Daily Quiz</span>
-                        <span class="pill">✨ Quizzes About Anything</span>
-                    </div>
-                    <div class="app-actions">
-                        <a href="https://apps.apple.com/ro/app/mindzy/id6759401430" class="btn btn-ghost" target="_blank" rel="noopener">App Store</a>
-                        <a href="mindzy-privacy.html" class="btn btn-link">Privacy Policy</a>
-                    </div>
-                </div>
+<section class="pc" id="paci">
+  <div class="night"><img class="bg" src="images/site/sky-night.webp" alt="" loading="lazy">
+    <h2><span class="name"><img src="images/paci/icon.webp" alt="">Paci</span> <span class="q">A bottle takes two taps. A nap takes one.</span></h2>
+    <p class="lead">A baby tracker for iPhone with big, clear buttons, made to be used with one hand.</p>
+    <div class="go"><span class="soon">Coming soon</span><a class="pill light" href="paci.html">More about Paci</a></div>
+    <div class="trio" id="trio">
+      <div class="phone p1"><div><img src="images/paci/routine.webp" alt="Paci routine with the next bottle ready to log" loading="lazy"><i class="isle"></i></div></div>
+      <div class="phone p3"><div><img src="images/paci/sleep.webp" alt="Paci sleep screen with a chart for each day" loading="lazy"><i class="isle"></i></div></div>
+      <div class="phone p2"><div><img src="images/paci/today.webp" alt="Paci Today screen with milk, sleep and diapers so far" loading="lazy"><i class="isle"></i></div></div>
+    </div>
+  </div>
+  <div class="facts wrap">
+    <div><h3>The whole day</h3><p>Bottles, breastfeeding, pumping, solids, sleep, diapers, growth and medicines.</p></div>
+    <div><h3>What comes next</h3><p>A routine shows the next feed or nap, and there’s a dark look for the night.</p></div>
+    <div><h3>No account to start</h3><p>Open it and log the first bottle.</p></div>
+    <div><h3>Shared with Paci Pro</h3><p>The paid version keeps the same log on every phone in the family, up to 10 people.</p></div>
+  </div>
+</section>
 
-                <!-- Paci -->
-                <div class="app-card app-card-wide">
-                    <div>
-                        <div class="app-card-header">
-                            <div class="app-name">Paci</div>
-                            <div class="app-tagline">The easy way to track your baby.</div>
-                        </div>
-                        <p class="app-description">Feeds, sleep, diapers, growth and health in one place, shared by the whole family. A bottle takes two taps, a nap takes one. Make a routine for the day, see what comes next, and turn any period into a tidy PDF for the doctor.</p>
-                        <div class="app-pills">
-                            <span class="pill">🍼 Feeds &amp; Sleep</span>
-                            <span class="pill">🗓️ Your Own Routine</span>
-                            <span class="pill">📈 Growth Curves</span>
-                            <span class="pill">👨‍👩‍👧 One Log for the Family</span>
-                        </div>
-                        <div class="app-actions">
-                            <span class="btn btn-muted">Coming Soon</span>
-                            <a href="paci.html" class="btn btn-link">About Paci</a>
-                            <a href="paci-privacy.html" class="btn btn-link">Privacy Policy</a>
-                        </div>
-                    </div>
-                    <img src="images/paci/screen-today.jpg" width="791" height="1720" loading="lazy" alt="Paci's Today page">
-                </div>
+<section class="pair wrap" id="about">
+  <h2>How we work. <span class="q">The same three rules for every app.</span></h2>
+  <dl>
+    <div><dt>Privacy first</dt><dd>We collect as little as we can, and each app has its own clear privacy policy.</dd></div>
+    <div><dt>Security focused</dt><dd>Built with industry-standard security practices.</dd></div>
+    <div><dt>Independent</dt><dd>A small team with high standards, making a few apps and looking after them.</dd></div>
+  </dl>
+</section>
 
-            </div>
-        </div>
-    </section>
+<section class="end" id="contact"><img class="bg" src="images/site/sky-day.webp" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>Say hello.</h2>
+    <p class="lead">Questions and feedback both reach the people who make the apps.</p>
+    <div class="mails"><a class="pill" href="mailto:contact@craftingbytes.eu">contact@craftingbytes.eu</a><a class="pill light" href="mailto:support@craftingbytes.eu">support@craftingbytes.eu</a></div>
+  </div>
+  <footer>
+    <div class="wrap">
+      <div><a class="brand" href="#top"><img src="favicon.svg" alt="" width="28" height="28">Crafting Bytes</a><p>&copy; 2026 Crafting Bytes</p></div>
+      <nav class="cols" aria-label="Footer">
+        <div><p>Apps</p><ul><li><a href="#wealthsnap">WealthSnap</a></li><li><a href="#mindzy">Mindzy</a></li><li><a href="paci.html">Paci</a></li></ul></div>
+        <div><p>Privacy</p><ul><li><a href="privacy-policy.html">All policies</a></li><li><a href="wealthsnap-privacy.html">WealthSnap</a></li><li><a href="mindzy-privacy.html">Mindzy</a></li><li><a href="paci-privacy.html">Paci</a></li></ul></div>
+        <div><p>More</p><ul><li><a href="wealthsnap-data-sources.html">WealthSnap data sources</a></li><li><a href="paci.html#help">Paci help</a></li><li><a href="mailto:contact@craftingbytes.eu">contact@craftingbytes.eu</a></li></ul></div>
+      </nav>
+    </div>
+  </footer>
+</section>
+</main>
 
-    <!-- About -->
-    <section id="about">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-label">Our Principles</div>
-                <h2 class="section-title">How we build</h2>
-            </div>
-            <div class="principles-grid">
-                <div class="principle-card">
-                    <span class="principle-icon">🔐</span>
-                    <div class="principle-title">Privacy First</div>
-                    <p class="principle-text">Each app has its own clear privacy policy. We build for minimal data footprint by design.</p>
-                </div>
-                <div class="principle-card">
-                    <span class="principle-icon">🛡️</span>
-                    <div class="principle-title">Security Focused</div>
-                    <p class="principle-text">Built with industry-standard security practices and regular security audits.</p>
-                </div>
-                <div class="principle-card">
-                    <span class="principle-icon">🎯</span>
-                    <div class="principle-title">Independent &amp; Focused</div>
-                    <p class="principle-text">Small team, big standards. We obsess over quality so you don't have to think about it.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-label">Get in Touch</div>
-                <h2 class="section-title">Say hello</h2>
-            </div>
-            <p class="contact-description">Have questions or feedback? We'd love to hear from you.</p>
-            <div class="contact-links">
-                <a href="mailto:contact@craftingbytes.eu" class="contact-link">
-                    <div>
-                        <div class="contact-link-label">General</div>
-                        <div class="contact-link-value">contact@craftingbytes.eu</div>
-                    </div>
-                </a>
-                <a href="mailto:support@craftingbytes.eu" class="contact-link">
-                    <div>
-                        <div class="contact-link-label">Support</div>
-                        <div class="contact-link-value">support@craftingbytes.eu</div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <a href="#" class="footer-logo">Crafting Bytes</a>
-                    <p>Crafting innovative mobile experiences, one app at a time.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="privacy-policy.html">Privacy Policies</a></li>
-                        <li><a href="wealthsnap-privacy.html">WealthSnap Privacy</a></li>
-                        <li><a href="wealthsnap-data-sources.html">WealthSnap Data Sources</a></li>
-                        <li><a href="mindzy-privacy.html">Mindzy Privacy</a></li>
-                        <li><a href="paci-privacy.html">Paci Privacy</a></li>
-                        <li><a href="mailto:contact@craftingbytes.eu">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Apps</h4>
-                    <ul>
-                        <li><a href="#apps">WealthSnap</a></li>
-                        <li><a href="#apps">Mindzy</a></li>
-                        <li><a href="paci.html">Paci</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Crafting Bytes. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
+<script src="site.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

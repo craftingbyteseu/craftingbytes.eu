@@ -1,209 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paci, the easy baby tracker</title>
-    <meta name="description" content="Paci makes it easy to follow your baby's day: feeds, sleep, diapers, growth and health, shared by the whole family. For iPhone.">
-    <link rel="canonical" href="https://craftingbytes.eu/paci.html">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <meta name="theme-color" content="#0a0a0f">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Crafting Bytes">
-    <meta property="og:url" content="https://craftingbytes.eu/paci.html">
-    <meta property="og:title" content="Paci, the easy baby tracker">
-    <meta property="og:description" content="Paci makes it easy to follow your baby's day: feeds, sleep, diapers, growth and health, shared by the whole family. For iPhone.">
-    <meta property="og:image" content="https://craftingbytes.eu/images/paci/1-today.jpg">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Paci, the easy baby tracker">
-    <meta name="twitter:description" content="Paci makes it easy to follow your baby's day: feeds, sleep, diapers, growth and health, shared by the whole family. For iPhone.">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="paci.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paci, the easy baby tracker</title>
+<meta name="description" content="Paci makes it easy to follow your baby&#x27;s day: feeds, sleep, diapers, growth and health, shared by the whole family. For iPhone.">
+<link rel="canonical" href="https://craftingbytes.eu/paci.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b1238">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crafting Bytes">
+<meta property="og:url" content="https://craftingbytes.eu/paci.html">
+<meta property="og:title" content="Paci, the easy baby tracker">
+<meta property="og:description" content="Paci makes it easy to follow your baby&#x27;s day: feeds, sleep, diapers, growth and health, shared by the whole family. For iPhone.">
+<meta property="og:image" content="https://craftingbytes.eu/images/paci/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A hand holding a phone with Paci's Today page, at night">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/wix-madefor-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/wix-madefor-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="paci.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="paci">
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav dark" id="nav">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="28" height="28">Crafting Bytes</a>
+    <nav class="links" aria-label="Apps"><a href="index.html#wealthsnap">WealthSnap</a><a href="index.html#mindzy">Mindzy</a><a href="paci.html" aria-current="page">Paci</a></nav>
+    <a class="pill" href="index.html#contact">Contact</a>
+    <details class="menu">
+      <summary aria-label="Menu"><i></i></summary>
+      <nav aria-label="Menu">
+        <a href="index.html#wealthsnap"><img src="images/wealthsnap/icon.webp" alt="" width="34" height="34">WealthSnap</a>
+        <a href="index.html#mindzy"><img src="images/mindzy/icon.webp" alt="" width="34" height="34">Mindzy</a>
+        <a href="paci.html" aria-current="page"><img src="images/paci/icon.webp" alt="" width="34" height="34">Paci</a>
+        <a class="pill" href="index.html#contact">Contact</a>
+      </nav>
+    </details>
+  </div>
+</header>
 
-    <!-- Navigation -->
-    <nav class="nav">
-        <a href="index.html" class="nav-logo">Crafting Bytes</a>
-        <ul class="nav-links">
-            <li><a href="index.html#apps">Apps</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-    </nav>
+<main id="main">
+<section class="hero after-dark">
+  <div class="art" aria-hidden="true"><img src="images/site/sky-night.webp" alt="" fetchpriority="high"></div>
+  <div class="wrap">
+    <p class="name paci-name"><img src="images/paci/icon.webp" alt="" width="52" height="52">Paci</p>
+    <h1>The easy way to track your baby</h1>
+    <p class="lead">Paci makes it easy to follow your baby's day. A bottle takes two taps. A nap takes one.</p>
+    <span class="soon">Coming soon to the App Store</span>
+    <p class="fine">For iPhone with iOS 18 or later. In English, German, Spanish, French, Italian, Brazilian Portuguese, Japanese and Romanian.</p>
+  </div>
+  <div class="hold">
+    <div class="glass"><img src="images/paci/today.webp" alt="Paci's Today page: how much milk so far, the last feed, buttons to log, and the routine" width="900" height="1955" fetchpriority="high"><i class="isle"></i></div>
+    <img src="images/site/hand.webp" alt="" width="960" height="1429">
+  </div>
+</section>
 
-    <main>
-        <header class="paci-hero">
-            <div class="container paci-hero-grid">
-                <div class="paci-hero-text">
-                    <p class="paci-brand"><img src="images/paci/icon.png" width="64" height="64" alt="">Paci</p>
-                    <h1>The easy way to track your baby</h1>
-                    <p class="paci-lead">Paci makes it easy to follow your baby's day. A bottle takes two taps. A nap takes one.</p>
-                    <p class="paci-soon">Coming soon to the App Store</p>
-                    <p class="paci-small">For iPhone with iOS 18 or later. In English, German, Spanish, French, Italian, Brazilian Portuguese, Japanese and Romanian.</p>
-                </div>
-                <div class="paci-phone"><img src="images/paci/screen-today.jpg" width="791" height="1720" alt="Paci's Today page: how much milk so far, the last feed, buttons to log, and the routine"></div>
-            </div>
-        </header>
+<section class="shots" aria-labelledby="shots-title">
+  <div class="wrap shots-head">
+    <h2 id="shots-title">Big, clear buttons. <span class="q">And a dark look for the night feeds.</span></h2>
+    <div class="turn"><button type="button" class="prev" aria-label="Previous screens"></button><button type="button" class="next" aria-label="More screens"></button></div>
+  </div>
+  <ul class="row" id="row" tabindex="0" aria-label="Screens from Paci">
+    <li class="tile shot peach"><h3>A bottle in two taps</h3><p>The last amount is already filled in.</p><div class="phone"><div><img src="images/paci/bottle.webp" alt="The bottle page, with 6 oz filled in" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot mint"><h3>A routine for the day</h3><p>See what comes next, ticked off as you log.</p><div class="phone"><div><img src="images/paci/routine.webp" alt="A routine for the day, with what comes next" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot lilac"><h3>Sleep, day by day</h3><p>Nights and naps over the whole week.</p><div class="phone"><div><img src="images/paci/sleep.webp" alt="The week of sleep, night by night" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot honey"><h3>Every week of milk</h3><p>How much, each day and through the day.</p><div class="phone"><div><img src="images/paci/milk.webp" alt="The milk of a week, day by day" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot rose"><h3>Watch your baby grow</h3><p>Weight, length and head on growth curves.</p><div class="phone"><div><img src="images/paci/growth.webp" alt="Weight on a growth curve" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot sky"><h3>The family keeps up</h3><p>A notification when someone logs. <span class="pro">Paci Pro</span></p><div class="phone"><div><img src="images/paci/notices.webp" alt="What the others in the family logged" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot dusk"><h3>On the Lock Screen</h3><p>The sleep timer keeps running there. <span class="pro">Paci Pro</span></p><div class="phone"><div><img src="images/paci/lock.webp" alt="A nap running on the Lock Screen" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+    <li class="tile shot stone"><h3>A reminder to pump</h3><p>After the time you choose. <span class="pro">Paci Pro</span></p><div class="phone"><div><img src="images/paci/pump.webp" alt="Logging pumped milk, with a reminder in 3 hours" width="900" height="1955" loading="lazy"><i class="isle"></i></div></div></li>
+  </ul>
+</section>
 
-        <section class="paci-gallery" aria-label="Pictures of Paci">
-            <ul tabindex="0">
-                <li><img src="images/paci/2-bottle.jpg" width="660" height="1434" loading="lazy" alt="Logging a bottle: the last amount is already filled in"></li>
-                <li><img src="images/paci/3-routine.jpg" width="660" height="1434" loading="lazy" alt="A routine for the day, with what comes next"></li>
-                <li><img src="images/paci/4-notices.jpg" width="660" height="1434" loading="lazy" alt="What the others in the family logged"></li>
-                <li><img src="images/paci/5-sleep.jpg" width="660" height="1434" loading="lazy" alt="The week of sleep, night by night"></li>
-                <li><img src="images/paci/6-milk.jpg" width="660" height="1434" loading="lazy" alt="The milk of a week, day by day"></li>
-                <li><img src="images/paci/7-growth.jpg" width="660" height="1434" loading="lazy" alt="Weight on a growth curve"></li>
-                <li><img src="images/paci/8-lock.jpg" width="660" height="1434" loading="lazy" alt="A nap running on the Lock Screen"></li>
-                <li><img src="images/paci/9-wall.jpg" width="660" height="1434" loading="lazy" alt="Everything Paci can log"></li>
-            </ul>
-        </section>
+<section class="does wrap" aria-label="What Paci does">
+  <div>
+    <h2>Easy from the first day</h2>
+    <ul class="ticks">
+      <li>Big, clear buttons you choose yourself</li>
+      <li>The next bottle opens with the last amount already filled in</li>
+      <li>No account needed to start</li>
+      <li>A dark look for the night feeds</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Everything in one place</h2>
+    <ul class="ticks">
+      <li>Breastfeeding, bottles, pumping, solids and water</li>
+      <li>Sleep and diapers</li>
+      <li>Weight, length and head on growth curves</li>
+      <li>Temperature, symptoms and medicines</li>
+      <li>Baths, walks and tummy time</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Know what comes next</h2>
+    <p>Make your own routine. Paci shows what's next and ticks it off as you log.</p>
+  </div>
+  <div>
+    <h2>Ready for the doctor</h2>
+    <p>Turn any period into a tidy PDF, to print or to send.</p>
+  </div>
+</section>
 
-        <section class="paci-what">
-            <div class="container">
-                <div class="paci-cols">
-                    <div>
-                        <h2>Easy from the first day</h2>
-                        <ul>
-                            <li>Big, clear buttons you choose yourself</li>
-                            <li>The next bottle opens with the last amount already filled in</li>
-                            <li>No account needed to start</li>
-                            <li>A dark look for the night feeds</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h2>Everything in one place</h2>
-                        <ul>
-                            <li>Breastfeeding, bottles, pumping, solids and water</li>
-                            <li>Sleep and diapers</li>
-                            <li>Weight, length and head on growth curves</li>
-                            <li>Temperature, symptoms and medicines</li>
-                            <li>Baths, walks and tummy time</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h2>Know what comes next</h2>
-                        <p>Make your own routine. Paci shows what's next and ticks it off as you log.</p>
-                    </div>
-                    <div>
-                        <h2>Ready for the doctor</h2>
-                        <p>Turn any period into a tidy PDF, to print or to send.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section class="plans wrap" aria-label="Free and Paci Pro">
+  <div class="tile plan free">
+    <h2>Free, for every kid</h2>
+    <ul class="ticks">
+      <li>Logging, every kind</li>
+      <li>Routines, growth and milestones</li>
+      <li>The last 30 days of history, and their PDF</li>
+      <li>Backups by hand</li>
+    </ul>
+  </div>
+  <div class="tile plan pro-plan"><img class="bg" src="images/site/sky-night.webp" alt="" loading="lazy">
+    <h2>With Paci Pro</h2>
+    <ul class="ticks">
+      <li>The same log on every phone, for up to 10 people</li>
+      <li>A notification when someone in the family logs</li>
+      <li>A reminder to pump, after the time you choose</li>
+      <li>Widgets, and the sleep timer on the Lock Screen</li>
+      <li>All your history</li>
+      <li>A backup every day, by itself</li>
+    </ul>
+    <p>One subscription covers the whole family, and the yearly plan starts with 7 free days.</p>
+  </div>
+</section>
 
-        <section class="paci-pro">
-            <div class="container paci-cols">
-                <div>
-                    <h2>Free, for every kid</h2>
-                    <ul>
-                        <li>Logging, every kind</li>
-                        <li>Routines, growth and milestones</li>
-                        <li>The last 30 days of history, and their PDF</li>
-                        <li>Backups by hand</li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>With Paci Pro</h2>
-                    <ul>
-                        <li>The same log on every phone, for up to 10 people</li>
-                        <li>A notification when someone in the family logs</li>
-                        <li>A reminder to pump, after the time you choose</li>
-                        <li>Widgets, and the sleep timer on the Lock Screen</li>
-                        <li>All your history</li>
-                        <li>A backup every day, by itself</li>
-                    </ul>
-                    <p>One subscription covers the whole family, and the yearly plan starts with 7 free days.</p>
-                </div>
-            </div>
-        </section>
+<section class="pair help wrap" id="help">
+  <div>
+    <h2>Help</h2>
+    <p>Something doesn't work, or you miss something? <a href="#write">Write to us</a>.</p>
+  </div>
+  <div>
+    <details>
+      <summary>How do I bring in my family?</summary>
+      <p>In Paci, open <strong>Settings › Family › Invite</strong>. Paci makes a code that works for 24 hours. The others install Paci, then point their iPhone's camera at the code or type it in.</p>
+      <p>A family can have up to 10 people. Inviting is part of Paci Pro, and only one of you needs it: joining a family with Pro costs nothing.</p>
+    </details>
+    <details>
+      <summary>An entry doesn't show up on the other phone. What now?</summary>
+      <p>With Paci Pro, entries show up on every phone at once, as long as both are online. Without Pro, phones update once a day.</p>
+      <p>Check the connection on both phones, install the newest version of Paci on both, and open it. An entry made without a connection waits on that phone and is sent the next time Paci is open and online. If it still doesn't show up, write to us.</p>
+    </details>
+    <details>
+      <summary>I have a new iPhone. How do I move my data?</summary>
+      <p>On the old phone, open <strong>Settings › Account</strong> and save your data with Apple or Google. On the new one, sign in with the same account and everything is there.</p>
+      <p>Do this before you give the old phone away. Without an account, only that phone can open your log.</p>
+    </details>
+    <details>
+      <summary>Can Paci remind me to pump?</summary>
+      <p>Yes, with Paci Pro. Tap <strong>Pump</strong> on Today, turn on <strong>Remind me to pump again</strong> and choose after how long. You'll find the same switch in <strong>Settings › Pumping reminder</strong>, with quiet hours for the night.</p>
+      <p>It rings only on the phones where it is turned on, and every pumping you log starts the time again. If someone else logs a pumping for you, open Paci once on your phone so that the reminder moves too.</p>
+    </details>
+    <details>
+      <summary>How do backups work?</summary>
+      <p><strong>Settings › Backup</strong> saves your whole log in one file on your phone. You can make one by hand at any time. With Paci Pro it happens by itself, once a day.</p>
+      <p>Tap a backup to see what it holds and to put back what is missing. Restoring deletes nothing.</p>
+      <p>If you delete Paci, its backups go too. To keep one somewhere else, open it and tap <strong>Send a copy</strong>.</p>
+    </details>
+    <details>
+      <summary>Can I give the log to our doctor?</summary>
+      <p>Yes. The Share button at the top of <strong>History</strong> makes a PDF of the days you choose, to print or send.</p>
+    </details>
+    <details>
+      <summary>How do I cancel Paci Pro?</summary>
+      <p>On your iPhone, open <strong>Settings › your name › Subscriptions</strong> and choose Paci. In Paci, <strong>Settings › Paci Pro</strong> takes you there too.</p>
+      <p>When Pro ends, nothing you logged is deleted and nobody leaves the family. Phones then update once a day, and days older than 30 wait until you have Pro again.</p>
+    </details>
+    <details>
+      <summary>I paid, but Paci doesn't show Pro.</summary>
+      <p>Open the Paci Pro page in Settings and tap <strong>Restore</strong>, with the same Apple Account you paid with. If that doesn't help, write to us.</p>
+    </details>
+    <details>
+      <summary>How do I delete my account and my data?</summary>
+      <p>Open <strong>Settings › Account › Delete account</strong>. If you are the only one in the family, the whole log is deleted too. If others are in it, you leave and they keep the log. If you want to keep it, make a backup first and send yourself a copy.</p>
+      <p>This doesn't stop a Paci Pro subscription, which Apple charges for. Cancel it first. The <a href="paci-privacy.html#deleting">privacy policy</a> says what is deleted when.</p>
+    </details>
+    <details>
+      <summary>Is what Paci shows medical advice?</summary>
+      <p>No. Goals, growth curves and milestones are a guide. Ask your doctor about your baby's health.</p>
+      <p>The growth curves are from the child growth standards of the World Health Organization (WHO). The milestones are from “Learn the Signs. Act Early.” by the CDC, the public health agency of the United States, and are free at <a href="https://www.cdc.gov/ActEarly" target="_blank" rel="noopener">cdc.gov/ActEarly</a>. Paci is an independent app, and using this material doesn't mean that they endorse it.</p>
+    </details>
+  </div>
+</section>
 
-        <section id="help" class="paci-help">
-            <div class="container">
-                <h2>Help</h2>
-                <details>
-                    <summary>How do I bring in my family?</summary>
-                    <p>In Paci, open <strong>Settings › Family › Invite</strong>. Paci makes a code that works for 24 hours. The others install Paci, then point their iPhone's camera at the code or type it in.</p><p>A family can have up to 10 people. Inviting is part of Paci Pro, and only one of you needs it: joining a family with Pro costs nothing.</p>
-                </details>
-                <details>
-                    <summary>An entry doesn't show up on the other phone. What now?</summary>
-                    <p>With Paci Pro, entries show up on every phone at once, as long as both are online. Without Pro, phones update once a day.</p><p>Check the connection on both phones, install the newest version of Paci on both, and open it. An entry made without a connection waits on that phone and is sent the next time Paci is open and online. If it still doesn't show up, write to us.</p>
-                </details>
-                <details>
-                    <summary>I have a new iPhone. How do I move my data?</summary>
-                    <p>On the old phone, open <strong>Settings › Account</strong> and save your data with Apple or Google. On the new one, sign in with the same account and everything is there.</p><p>Do this before you give the old phone away. Without an account, only that phone can open your log.</p>
-                </details>
-                <details>
-                    <summary>Can Paci remind me to pump?</summary>
-                    <p>Yes, with Paci Pro. Tap <strong>Pump</strong> on Today, turn on <strong>Remind me to pump again</strong> and choose after how long. You'll find the same switch in <strong>Settings › Pumping reminder</strong>, with quiet hours for the night.</p><p>It rings only on the phones where it is turned on, and every pumping you log starts the time again. If someone else logs a pumping for you, open Paci once on your phone so that the reminder moves too.</p>
-                </details>
-                <details>
-                    <summary>How do backups work?</summary>
-                    <p><strong>Settings › Backup</strong> saves your whole log in one file on your phone. You can make one by hand at any time. With Paci Pro it happens by itself, once a day.</p><p>Tap a backup to see what it holds and to put back what is missing. Restoring deletes nothing.</p><p>If you delete Paci, its backups go too. To keep one somewhere else, open it and tap <strong>Send a copy</strong>.</p>
-                </details>
-                <details>
-                    <summary>Can I give the log to our doctor?</summary>
-                    <p>Yes. The Share button at the top of <strong>History</strong> makes a PDF of the days you choose, to print or send.</p>
-                </details>
-                <details>
-                    <summary>How do I cancel Paci Pro?</summary>
-                    <p>On your iPhone, open <strong>Settings › your name › Subscriptions</strong> and choose Paci. In Paci, <strong>Settings › Paci Pro</strong> takes you there too.</p><p>When Pro ends, nothing you logged is deleted and nobody leaves the family. Phones then update once a day, and days older than 30 wait until you have Pro again.</p>
-                </details>
-                <details>
-                    <summary>I paid, but Paci doesn't show Pro.</summary>
-                    <p>Open the Paci Pro page in Settings and tap <strong>Restore</strong>, with the same Apple Account you paid with. If that doesn't help, write to us.</p>
-                </details>
-                <details>
-                    <summary>How do I delete my account and my data?</summary>
-                    <p>Open <strong>Settings › Account › Delete account</strong>. If you are the only one in the family, the whole log is deleted too. If others are in it, you leave and they keep the log. If you want to keep it, make a backup first and send yourself a copy.</p><p>This doesn't stop a Paci Pro subscription, which Apple charges for. Cancel it first. The <a href="paci-privacy.html#deleting">privacy policy</a> says what is deleted when.</p>
-                </details>
-                <details>
-                    <summary>Is what Paci shows medical advice?</summary>
-                    <p>No. Goals, growth curves and milestones are a guide. Ask your doctor about your baby's health.</p><p>The growth curves are from the child growth standards of the World Health Organization (WHO). The milestones are from “Learn the Signs. Act Early.” by the CDC, the public health agency of the United States, and are free at <a href="https://www.cdc.gov/ActEarly" target="_blank" rel="noopener">cdc.gov/ActEarly</a>. Paci is an independent app, and using this material doesn't mean that they endorse it.</p>
-                </details>
-                <div class="paci-write">
-                    <h3>Write to us</h3>
-                    <p>Something doesn't work, or you miss something? Write to <a href="mailto:contact@craftingbytes.eu?subject=Paci">contact@craftingbytes.eu</a>. In Paci, <strong>Settings › Contact us</strong> opens an email that already says which version you have.</p>
-                    <p><a href="paci-privacy.html">Paci's privacy policy</a> &nbsp;·&nbsp; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of use</a></p>
-                </div>
-            </div>
-        </section>
-    </main>
+<section class="end" id="write"><img class="bg" src="images/site/sky-dusk.webp" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>Write to us.</h2>
+    <p class="lead">In Paci, <strong>Settings › Contact us</strong> opens an email that already says which version you have.</p>
+    <div class="mails"><a class="pill" href="mailto:contact@craftingbytes.eu?subject=Paci">contact@craftingbytes.eu</a></div>
+    <p class="also"><a href="paci-privacy.html">Paci's privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of use</a></p>
+  </div>
+  <footer>
+    <div class="wrap">
+      <div><a class="brand" href="index.html"><img src="favicon.svg" alt="" width="28" height="28">Crafting Bytes</a><p>&copy; 2026 Crafting Bytes</p></div>
+      <nav class="cols" aria-label="Footer">
+        <div><p>Apps</p><ul><li><a href="index.html#wealthsnap">WealthSnap</a></li><li><a href="index.html#mindzy">Mindzy</a></li><li><a href="paci.html">Paci</a></li></ul></div>
+        <div><p>Privacy</p><ul><li><a href="privacy-policy.html">All policies</a></li><li><a href="wealthsnap-privacy.html">WealthSnap</a></li><li><a href="mindzy-privacy.html">Mindzy</a></li><li><a href="paci-privacy.html">Paci</a></li></ul></div>
+        <div><p>More</p><ul><li><a href="wealthsnap-data-sources.html">WealthSnap data sources</a></li><li><a href="paci.html#help">Paci help</a></li><li><a href="mailto:contact@craftingbytes.eu">contact@craftingbytes.eu</a></li></ul></div>
+      </nav>
+    </div>
+  </footer>
+</section>
+</main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <a href="index.html" class="footer-logo">Crafting Bytes</a>
-                    <p>Crafting innovative mobile experiences, one app at a time.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="privacy-policy.html">Privacy Policies</a></li>
-                        <li><a href="wealthsnap-privacy.html">WealthSnap Privacy</a></li>
-                        <li><a href="wealthsnap-data-sources.html">WealthSnap Data Sources</a></li>
-                        <li><a href="mindzy-privacy.html">Mindzy Privacy</a></li>
-                        <li><a href="paci-privacy.html">Paci Privacy</a></li>
-                        <li><a href="mailto:contact@craftingbytes.eu">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Apps</h4>
-                    <ul>
-                        <li><a href="index.html#apps">WealthSnap</a></li>
-                        <li><a href="index.html#apps">Mindzy</a></li>
-                        <li><a href="paci.html">Paci</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Crafting Bytes. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
+<script src="site.js"></script>
+<script>
+// The row of screens: its two buttons move it by one screenful
+(() => {
+  const row = document.getElementById('row'), [prev, next] = document.querySelectorAll('.turn button');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const turn = (way) => {
+    const card = row.children[1].offsetLeft - row.children[0].offsetLeft;
+    row.scrollBy({ left: way * card * Math.max(1, Math.floor(innerWidth * .7 / card)), behavior: calm ? 'auto' : 'smooth' });
+  };
+  const ends = () => {
+    prev.setAttribute('aria-disabled', row.scrollLeft < 8);
+    next.setAttribute('aria-disabled', row.scrollLeft > row.scrollWidth - row.clientWidth - 8);
+  };
+  prev.addEventListener('click', () => turn(-1));
+  next.addEventListener('click', () => turn(1));
+  row.addEventListener('scroll', ends, { passive: true });
+  addEventListener('resize', ends);
+  ends();
+})();
+</script>
 </body>
 </html>
