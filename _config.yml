@@ -1,0 +1,2 @@
+# GitHub Pages leaves out folders that start with a dot. Apple reads .well-known for links that open the apps.
+include: [".well-known"]

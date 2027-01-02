@@ -1,0 +1,7 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["FKY8R9TLLX.eu.craftingbytes.stickynotes"], "components": [{ "/": "/sticky/*" }] }
+    ]
+  }
+}

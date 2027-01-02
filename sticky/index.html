@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="You're invited to a sticky">
+<meta property="og:description" content="Open it in the free Sticky Notes app for iPhone.">
+<title>You're invited to a sticky</title>
+<style>
+  :root { color-scheme: light dark; --page: #fff; --text: #1d1b16; }
+  @media (prefers-color-scheme: dark) { :root { --page: #1c1c1e; --text: #fff; } }
+  body { margin: 0; min-height: 100svh; box-sizing: border-box; padding: 12vh 28px 44px; display: flex; flex-direction: column;
+    align-items: center; text-align: center; background: var(--page); color: var(--text); font: 17px/24px system-ui, sans-serif; }
+  .paper { width: 200px; height: 200px; rotate: -4deg; filter: drop-shadow(0 6px 8px rgb(0 0 0 / .2)); }
+  h1 { margin: 44px 0 10px; font-size: 30px; line-height: 36px; }
+  p { margin: 0; max-width: 340px; }
+  [hidden] { display: none !important; }
+  nav { margin-top: auto; padding-top: 32px; width: 100%; max-width: 400px; display: grid; gap: 12px; }
+  a { padding: 15px; border-radius: 27px; font-weight: 600; text-decoration: none; color: var(--text); border: 1.5px solid #8a8a93; }
+  a.main { background: var(--text); color: var(--page); border-color: var(--text); }
+</style>
+</head>
+<body>
+<svg class="paper" viewBox="0 0 200 200" aria-hidden="true"><path fill="#FF9EB5" d="M0 0H200V168L168 200H0Z"/><path fill="#DE7390" d="M168 168H200L168 200Z"/><path fill="none" stroke="#1D1B16" stroke-width="5" stroke-linecap="round" d="M28 52H132M28 88H152M28 124H106"/></svg>
+<h1>You're invited to a sticky</h1>
+<p id="text">Get the free Sticky Notes app, then come back and tap Open.</p>
+<nav id="buttons">
+  <!-- Filled in once the app is on the App Store: https://apps.apple.com/app/id... -->
+  <a class="main" id="get" href="#" hidden>Get the app</a>
+  <a id="open" href="#">Open</a>
+</nav>
+<script>
+  // The code stays in the browser: nothing after the # is sent to this website.
+  const code = location.hash.slice(1);
+  if (/^[A-Za-z0-9]{20,64}$/.test(code)) {
+    document.getElementById("open").href = "stickynotes://join/" + code;
+  } else {
+    document.getElementById("text").textContent = "This link is incomplete. Ask for it again, and open the whole link.";
+    document.getElementById("buttons").hidden = true;
+  }
+</script>
+</body>
+</html>
